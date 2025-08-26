@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Carbook</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    
+    <link href="https://fonts.googleapis.com/css?family=Poppins:200,300,400,500,600,700,800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="{{asset('frontend/css/open-iconic-bootstrap.min.css')}}">
+    <link rel="stylesheet" href="{{asset('frontend/css/animate.css')}}">
+    
+    <link rel="stylesheet" href="{{asset('frontend/css/owl.carousel.min.css')}}">
+    <link rel="stylesheet" href="{{asset('frontend/css/owl.theme.default.min.css')}}">
+    <link rel="stylesheet" href="{{asset('frontend/css/magnific-popup.css')}}">
+
+    <link rel="stylesheet" href="{{asset('frontend/css/aos.css')}}">
+
+    <link rel="stylesheet" href="{{asset('frontend/css/ionicons.min.css')}}">
+
+    <link rel="stylesheet" href="{{asset('frontend/css/bootstrap-datepicker.css')}}">
+    <link rel="stylesheet" href="{{asset('frontend/css/jquery.timepicker.css')}}">
+
+    
+    <link rel="stylesheet" href="{{asset('frontend/css/flaticon.css')}}">
+    <link rel="stylesheet" href="{{asset('frontend/css/icomoon.css')}}">
+    <link rel="stylesheet" href="{{asset('frontend/css/style.css')}}">
+  </head>
+  <body>
+    
+	  <nav class="navbar navbar-expand-lg navbar-dark ftco_navbar bg-dark ftco-navbar-light" id="ftco-navbar">
+	    <div class="container">
+	      <a class="navbar-brand" href="index.html">Car<span>Book</span></a>
+	      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#ftco-nav" aria-controls="ftco-nav" aria-expanded="false" aria-label="Toggle navigation">
+	        <span class="oi oi-menu"></span> Menu
+	      </button>
+
+	      <div class="collapse navbar-collapse" id="ftco-nav">
+	        <ul class="navbar-nav ml-auto">
+            <li class="nav-item active"><a href="{{route('frontend.home')}}" class="nav-link">Home</a></li>
+	          <li class="nav-item"><a href="{{route('frontend.about')}}" class="nav-link">About</a></li>
+	          <li class="nav-item"><a href="{{route('frontend.services')}}" class="nav-link">Services</a></li>
+	          <li class="nav-item"><a href="{{route('frontend.princing')}}" class="nav-link">Pricing</a></li>
+	          <li class="nav-item"><a href="{{route('frontend.cars')}}" class="nav-link">Cars</a></li>
+	          <li class="nav-item"><a href="{{route('frontend.blog')}}" class="nav-link">Blog</a></li>
+	          <li class="nav-item"><a href="{{route('frontend.contact')}}" class="nav-link">Contact</a></li>
+	          <li class="nav-item"><a href="{{route('login')}}" class="nav-link">Login</a></li>
+	        </ul>
+	      </div>
+	    </div>
+	  </nav>
+    <!-- END nav -->
+    
+    <section class="hero-wrap hero-wrap-2 js-fullheight" style="background-image: url('frontend/images/bg_3.jpg');" data-stellar-background-ratio="0.5">
+      <div class="overlay"></div>
+      <div class="container">
+        <div class="row no-gutters slider-text js-fullheight align-items-end justify-content-start">
+          <div class="col-md-9 ftco-animate pb-5">
+          	<p class="breadcrumbs"><span class="mr-2"><a href="index.html">Home <i class="ion-ios-arrow-forward"></i></a></span> <span>Contact <i class="ion-ios-arrow-forward"></i></span></p>
+            <h1 class="mb-3 bread">Contact Us</h1>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ftco-section contact-section">
+  <div class="container">
+    <div class="row d-flex mb-5 contact-info">
+      <div class="col-md-4">
+        <div class="row mb-5">
+          <div class="col-md-12">
+            <div class="border w-100 p-4 rounded mb-2 d-flex">
+              <div class="icon mr-3">
+                <span class="icon-map-o"></span>
+              </div>
+              <p><span>Alamat:</span> Jl. Contoh No. 123, Jakarta Selatan, Indonesia</p>
+            </div>
+          </div>
+          <div class="col-md-12">
+            <div class="border w-100 p-4 rounded mb-2 d-flex">
+              <div class="icon mr-3">
+                <span class="icon-mobile-phone"></span>
+              </div>
+              <p><span>Telepon:</span> <a href="tel://+6281234567890">+62 812 3456 7890</a></p>
+            </div>
+          </div>
+          <div class="col-md-12">
+            <div class="border w-100 p-4 rounded mb-2 d-flex">
+              <div class="icon mr-3">
+                <span class="icon-envelope-o"></span>
+              </div>
+              <p><span>Email:</span> <a href="mailto:info@carbook.co.id">info@carbook.co.id</a></p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-8 block-9 mb-md-5">
+        <form action="#" class="bg-light p-5 contact-form">
+          <div class="form-group">
+            <input type="text" class="form-control" placeholder="Nama Anda">
+          </div>
+          <div class="form-group">
+            <input type="text" class="form-control" placeholder="Email Anda">
+          </div>
+          <div class="form-group">
+            <input type="text" class="form-control" placeholder="Subjek">
+          </div>
+          <div class="form-group">
+            <textarea name="" id="" cols="30" rows="7" class="form-control" placeholder="Pesan Anda"></textarea>
+          </div>
+          <div class="form-group">
+            <input type="submit" value="Kirim Pesan" class="btn btn-primary py-3 px-5">
+          </div>
+        </form>
+      </div>
+    </div>
+    <div class="row justify-content-center">
+      <div class="col-md-12">
+        <div id="map" class="bg-white"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+	
+
+<footer class="ftco-footer ftco-bg-dark ftco-section">
+  <div class="container">
+    <div class="row mb-5">
+      <div class="col-md">
+        <div class="ftco-footer-widget mb-4">
+          <h2 class="ftco-heading-2"><a href="#" class="logo">Car<span>book</span></a></h2>
+          <p>Carbook adalah layanan rental mobil terpercaya yang berlokasi di Jakarta Selatan. Kami menyediakan berbagai pilihan kendaraan untuk memenuhi kebutuhan perjalanan Anda.</p>
+          <ul class="ftco-footer-social list-unstyled float-md-left float-lft mt-5">
+            <li class="ftco-animate"><a href="#"><span class="icon-twitter"></span></a></li>
+            <li class="ftco-animate"><a href="#"><span class="icon-facebook"></span></a></li>
+            <li class="ftco-animate"><a href="#"><span class="icon-instagram"></span></a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-md">
+        <div class="ftco-footer-widget mb-4 ml-md-5">
+          <h2 class="ftco-heading-2">Informasi</h2>
+          <ul class="list-unstyled">
+            <li><a href="#" class="py-2 d-block">Tentang Kami</a></li>
+            <li><a href="#" class="py-2 d-block">Layanan</a></li>
+            <li><a href="#" class="py-2 d-block">Syarat & Ketentuan</a></li>
+            <li><a href="#" class="py-2 d-block">Jaminan Harga Terbaik</a></li>
+            <li><a href="#" class="py-2 d-block">Kebijakan Privasi & Cookies</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-md">
+         <div class="ftco-footer-widget mb-4">
+          <h2 class="ftco-heading-2">Dukungan Pelanggan</h2>
+          <ul class="list-unstyled">
+            <li><a href="#" class="py-2 d-block">FAQ</a></li>
+            <li><a href="#" class="py-2 d-block">Metode Pembayaran</a></li>
+            <li><a href="#" class="py-2 d-block">Tips Pemesanan</a></li>
+            <li><a href="#" class="py-2 d-block">Cara Kerja</a></li>
+            <li><a href="#" class="py-2 d-block">Hubungi Kami</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-md">
+        <div class="ftco-footer-widget mb-4">
+          <h2 class="ftco-heading-2">Ada Pertanyaan?</h2>
+          <div class="block-23 mb-3">
+            <ul>
+              <li><span class="icon icon-map-marker"></span><span class="text">Jl. Contoh No. 123, Jakarta Selatan, Indonesia</span></li>
+              <li><a href="#"><span class="icon icon-phone"></span><span class="text">+62 812 3456 7890</span></a></li>
+              <li><a href="#"><span class="icon icon-envelope"></span><span class="text">info@carbook.co.id</span></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="row">
+      <div class="col-md-12 text-center">
+        <p>
+          &copy;<script>document.write(new Date().getFullYear());</script> Semua Hak Dilindungi | Template ini dibuat dengan <i class="icon-heart color-danger" aria-hidden="true"></i> oleh <a href="https://colorlib.com" target="_blank">Colorlib</a>
+        </p>
+      </div>
+    </div>
+  </div>
+</footer>
+    
+  
+
+  <!-- loader -->
+  <div id="ftco-loader" class="show fullscreen"><svg class="circular" width="48px" height="48px"><circle class="path-bg" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke="#eeeeee"/><circle class="path" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke-miterlimit="10" stroke="#F96D00"/></svg></div>
+
+
+  <script src="{{asset('frontend/js/jquery.min.js')}}"></script>
+  <script src="{{asset('frontend/js/jquery-migrate-3.0.1.min.js')}}"></script>
+  <script src="{{asset('frontend/js/popper.min.js')}}"></script>
+  <script src="{{asset('frontend/js/bootstrap.min.js')}}"></script>
+  <script src="{{asset('frontend/js/jquery.easing.1.3.js')}}"></script>
+  <script src="{{asset('frontend/js/jquery.waypoints.min.js')}}"></script>
+  <script src="{{asset('frontend/js/jquery.stellar.min.js')}}"></script>
+  <script src="{{asset('frontend/js/owl.carousel.min.js')}}"></script>
+  <script src="{{asset('frontend/js/jquery.magnific-popup.min.js')}}"></script>
+  <script src="{{asset('frontend/js/aos.js')}}"></script>
+  <script src="{{asset('frontend/js/jquery.animateNumber.min.js')}}"></script>
+  <script src="{{asset('frontend/js/bootstrap-datepicker.js')}}"></script>
+  <script src="{{asset('frontend/js/jquery.timepicker.min.js')}}"></script>
+  <script src="{{asset('frontend/js/scrollax.min.js')}}"></script>
+  <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBVWaKrjvy3MaE7SQ74_uJiULgl1JY0H2s&sensor=false"></script>
+  <script src="{{asset('frontend/js/google-map.js')}}"></script>
+  <script src="{{asset('frontend/js/main.js')}}"></script>
+    
+  </body>
+</html>
